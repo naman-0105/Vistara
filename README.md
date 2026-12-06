@@ -147,8 +147,9 @@ npm run dev
 - `PORT`: API server port (default: `4000`)
 - `DB_PATH`: SQLite database file path (default: `data/vistara.sqlite`)
 - `DATASET_PATH`: Source JSON dataset path (default: `service-usage.json`)
-- `CORS_ORIGIN`: Allowed CORS origin (default: `false`)
+- `CORS_ORIGIN`: Allowed CORS origin for separate frontend hosting (default: `false`)
 - `NODE_ENV`: Set to `production` to serve `dist/` static assets through Express
+- `VITE_API_URL`: Optional frontend build-time API base URL (e.g. `https://your-backend.onrender.com`) when hosting the frontend separately from the Express server
 
 ---
 
